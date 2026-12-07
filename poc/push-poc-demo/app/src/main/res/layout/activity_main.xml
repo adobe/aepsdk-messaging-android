@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Local notifications, no server and no AEP SDK. Each button posts a different template."
+            android:textSize="14sp" />
+
+        <TextView style="@android:style/TextAppearance.Material.Subhead"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="Timer" />
+        <Button android:id="@+id/btn_timer"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Timer (30 s count-down, then expired view)" />
+        <Button android:id="@+id/btn_timer_short"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Timer (10 s, quick expiry check)" />
+
+        <TextView style="@android:style/TextAppearance.Material.Subhead"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="Image only" />
+        <Button android:id="@+id/btn_image_a"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="A: BigPictureStyle, no title / no body" />
+        <Button android:id="@+id/btn_image_b"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="B: custom XML layout, image view only" />
+
+        <TextView android:id="@+id/status"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>
